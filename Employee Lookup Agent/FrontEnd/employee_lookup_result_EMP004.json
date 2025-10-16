@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "employee_email": "amanda.tan@abc-company.com",
+  "employee_name": "Amanda Tan",
+  "employee_level": "Senior IC",
+  "employee_id": "EMP004",
+  "department": "Operations",
+  "purchase_limit": 10000,
+  "approved_items": [
+    "Apple MacBook for development and engineering",
+    "Company Car (with business justification and approval)"
+  ]
+}
